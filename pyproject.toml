@@ -5,7 +5,7 @@ description = "Scientific Contribution Graph API"
 requires-python = ">=3.10"
 dependencies = [
     "numpy==2.2.6",
-    "orjson==3.11.3",
+    "orjson==3.13.0",
     "psutil>=6.0.0",
     "pydantic>=2.0.0,<3.0.0",
     "torch>=2.6.0",
